@@ -102,19 +102,19 @@ const projects: Project[] = [
 		status: "In development",
 		screenshots: [
 			{
-				src: "/projects/berrylizzy/dashboard.png",
+				src: "/projects/berrylizzy/dashboard.jpeg",
 				alt: "BerryLizzy admin dashboard",
 				title: "Dashboard",
 			},
 			{
-				src: "/projects/berrylizzy/homepage.png",
+				src: "/projects/berrylizzy/homepage.jpeg",
 				alt: "BerryLizzy home page",
 				title: "Shop homepage",
 			},
 			{
-				src: "/projects/berrylizzy/orderspage.png",
-				alt: "BerryLizzy Admin orders page",
-				title: "Order management ",
+				src: "/projects/berrylizzy/profilepage.jpeg",
+				alt: "BerryLizzyUser profile page",
+				title: "Account Management ",
 			},
 		],
 		summary:
