@@ -10,7 +10,7 @@ const Footer = () => {
 
 				<div className="flex gap-6">
 					<a
-						href="https://github.com/"
+						href="https://github.com/wheazzyfinesse"
 						target="_blank"
 						rel="noreferrer"
 						className="transition hover:text-white"
@@ -18,12 +18,12 @@ const Footer = () => {
 						GitHub ↗
 					</a>
 					<a
-						href="https://www.linkedin.com/"
+						href="https://www.instagram.com/wheazzyfinesse"
 						target="_blank"
 						rel="noreferrer"
 						className="transition hover:text-white"
 					>
-						LinkedIn ↗
+						Instagram ↗
 					</a>
 				</div>
 			</div>
